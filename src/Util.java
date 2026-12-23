@@ -1,4 +1,10 @@
 public class Util {
+    public static String byteToBinaryString(byte arg)
+    {
+        return String.format("%8s",
+                        Integer.toBinaryString(arg & 0xFF))
+                .replace(' ', '0');
+    }
     public static InstructionUnit[] generateInstructionUnitSet()
     {
         InstructionUnit ius[] = new InstructionUnit[255];
